@@ -1,0 +1,77 @@
+:root {
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#06b6d4;
+  --muted:#94a3b8;
+  --glass: rgba(255,255,255,0.04);
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+/* Reset and body */
+* { box-sizing: border-box; }
+html, body {
+  height:100%;
+  margin:0;
+  background:linear-gradient(180deg,var(--bg) 0%, #071126 100%);
+  color:#e6eef6;
+}
+
+.wrap {
+  min-height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+}
+
+/* Card */
+.card {
+  width:100%;
+  max-width:760px;
+  border-radius:16px;
+  background:linear-gradient(180deg,var(--card),#071029 120%);
+  padding:28px;
+  box-shadow:0 8px 30px rgba(2,6,23,0.7);
+  backdrop-filter:blur(6px);
+  border:1px solid rgba(255,255,255,0.03);
+
+  display:grid;
+  grid-template-columns:120px 1fr;
+  gap:20px;
+  align-items:center;
+}
+
+/* Avatar */
+.avatar {
+  width:120px;
+  height:120px;
+  border-radius:14px;
+  background:linear-gradient(135deg,var(--accent),#7c3aed);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:700;
+  font-size:28px;
+  color:#041023;
+}
+
+/* Texts */
+h1 { margin:0; font-size:20px; letter-spacing:0.2px; }
+.sub { color:var(--muted); font-size:13px; margin-top:6px; }
+.content p { margin:0 0 12px 0; line-height:1.48; }
+
+/* Pills */
+.meta { display:flex; gap:12px; margin-top:14px; }
+.pill {
+  padding:8px 12px;
+  border-radius:999px;
+  font-size:13px;
+  background:var(--glass);
+  border:1px solid rgba(255,255,255,0.03);
+}
+
+/* Responsive */
+@media (max-width:520px) {
+  .card { grid-template-columns:1fr; text-align:left; }
+  .avatar { margin:0 auto; }
+}
